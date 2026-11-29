@@ -6,13 +6,8 @@ export interface QqGroup {
 
 export const officialGroups: QqGroup[] = [
   {
-    name: '答疑解惑群',
-    description: '日志排查、提问技巧交流',
-    url: 'https://qm.qq.com/q/gZ2El58RVe'
-  },
-  {
-    name: 'LogShare 官方交流群',
-    description: '公告与更新第一时间发布',
+    name: '玩家游戏交流群（解答问题）',
+    description: '可以随便交流什么游戏',
     url: 'https://qm.qq.com/q/FOGt99aayY'
   }
 ]
