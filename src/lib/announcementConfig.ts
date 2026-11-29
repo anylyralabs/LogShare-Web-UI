@@ -13,21 +13,15 @@ export interface AnnouncementConfig {
 
 export const announcementConfig: AnnouncementConfig = {
   id: '20261015_entity_rename_notice',
-  title: '关于 LogShare 的运营主体变更通知',
+  title: '关于 柠泽资源站 停止运营通知',
   content:
-    'LogShare 的运营主体已由 NingZeStudio（柠泽工作室）更名为 AnyLyraLabs。\n\n望周知。',
+    '尽管万分不舍，我们仍不得不遗憾地宣布：柠泽资源站（miawa.cn）已于2026年11月28日凌晨正式关闭。\n柠泽资源站自2025年11月4日成立以来，持续为 Minecraft 社区分担启动器下载压力，累计接收社区赞助1250元，累计分担下载流量170TB有余，承载超150万次下载。我们始终相信，用户选择我们，便是信任我们。感谢所有人一路以来的支持与陪伴！\n山高路远，有缘再见。',
   links: [
     {
-      label: '开源仓库（CNB）',
-      url: 'https://cnb.cool/MornZe-Dev/LogShare',
+      label: '我知道了',
+      url: '#',
       icon: 'Github',
       color: 'blue'
-    },
-    {
-      label: 'GitHub 只读镜像',
-      url: 'https://github.com/anylyralabs/LogShare',
-      icon: 'Github',
-      color: 'zinc'
     }
   ]
 }
