@@ -76,8 +76,8 @@ const updateWindow = () => {
 
   const rootRect = root.getBoundingClientRect()
   const container = props.scrollContainer
-  let viewTop = 0
-  let viewBottom = 0
+  let viewTop: number
+  let viewBottom: number
 
   if (container) {
     const containerRect = container.getBoundingClientRect()

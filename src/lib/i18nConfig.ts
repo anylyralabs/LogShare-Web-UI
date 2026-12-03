@@ -82,16 +82,6 @@ export const zhCN = {
   tips: '如果你不曾看懂这个页面所表达的内容，那么请你点击"分享日志"按钮，将链接复制粘贴给可以帮助你的人。谢谢你的配合。',
 
   close: '关闭',
-  announcement_title: '最新公告',
-  announcement_qq_group_title: '官方 QQ 群开放',
-  announcement_qq_group_desc:
-    '欢迎加入我们的官方 QQ 交流群，与其他用户交流经验，获取最新技术支持和更新资讯。',
-  announcement_join_qq_group: '加入官方 QQ 群',
-  announcement_sponsor_title: '赞助支持计划',
-  announcement_sponsor_desc:
-    '如果您觉得这个项目对您有帮助，欢迎通过赞助支持我们。您的每一份支持都是我们继续前进的动力。',
-  announcement_sponsor_action: '立即赞助',
-  announcement_footer: '感谢您的关注与支持！',
 
   tutorials: '教程中心',
   tutorials_desc: '常见问题解决方案和使用教程',
@@ -286,16 +276,6 @@ export const zhTW = {
   tips: '如果你不曾看懂這個頁面所表達的內容，那麼請你點擊"分享記錄"按鈕，將鏈接複製粘貼給可以幫助你的人。謝謝你的配合。',
 
   close: '關閉',
-  announcement_title: '最新公告',
-  announcement_qq_group_title: '官方 QQ 群開放',
-  announcement_qq_group_desc:
-    '歡迎加入我們的官方 QQ 交流群，與其他用戶交流經驗，獲取最新技術支援和更新資訊。',
-  announcement_join_qq_group: '加入官方 QQ 群',
-  announcement_sponsor_title: '贊助支持計劃',
-  announcement_sponsor_desc:
-    '如果您覺得這個項目對您有幫助，歡迎通過贊助支持我們。您的每一份支持都是我們繼續前進的動力。',
-  announcement_sponsor_action: '立即贊助',
-  announcement_footer: '感謝您的關注與支持！',
 
   tutorials: '教程中心',
   tutorials_desc: '常見問題解決方案和使用教程',

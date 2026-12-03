@@ -65,7 +65,8 @@ Vue 3 + TypeScript 5 + Vite 7 前端，Minecraft/Hytale 日志分享与分析平
 
 - i18n 是自研实现，不是 vue-i18n：文案在 `src/lib/i18nConfig.ts`（`zhCN`/`zhTW`），运行时用 `src/lib/i18n.ts` 的 `t(key)`。两套语言包必须同时补齐。
 - 切换语言会 `window.location.reload()`；`localStorage.preferred_language` 决定语言。
-- 硬编码数据：`ApiDocsView.vue`（端点/示例）、`TutorialArticleView.vue`（教程）、`src/data/sponsors.ts`、`src/data/launchers.ts`、`src/data/groups.ts`、`src/lib/announcementConfig.ts`（公告/日志更新）。
+- 硬编码数据：`ApiDocsView.vue`（端点/示例）、`TutorialArticleView.vue`（教程）、`src/data/sponsors.ts`、`src/data/launchers.ts`、`src/data/groups.ts`、`src/lib/announcementConfig.ts`（公告）。
+- 公告使用浏览器原生 `<dialog>` + `showModal()`（`AnnouncementDialog.vue`），不走 `AppDialog`；关闭时写入已读标记。更新公告需同时更换 `announcementConfig.id`，否则已读用户不会再次看到。
 - 站内 API 文档是 VitePress 式三栏布局（左侧分组导航、正文、右侧本页目录；移动端为 select 目录），代码块统一用 `src/components/ApiCodeBlock.vue`；该组件用 highlight.js 高亮 JSON / bash / JavaScript。
 
 ## 样式

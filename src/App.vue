@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref, onMounted, onUnmounted, provide } from 'vue'
+import { ref, onMounted, onUnmounted } from 'vue'
 import { RouterView, RouterLink, useRoute } from 'vue-router'
 import {
   PhHeart as Heart,
@@ -23,9 +23,6 @@ import { t } from '@/lib/i18n'
 import { DEPLOY_HASH } from '@/lib/deployInfo'
 
 const route = useRoute()
-const announcementDialogRef = ref<InstanceType<typeof AnnouncementDialog> | null>(null)
-
-provide('announcementDialog', announcementDialogRef)
 
 // 顶栏滚动后切换为毛玻璃背景
 const isScrolled = ref(false)
@@ -202,7 +199,7 @@ onUnmounted(() => {
 
     <PwaUpdateToast />
     <PwaInstallPrompt />
-    <AnnouncementDialog ref="announcementDialogRef" />
+    <AnnouncementDialog />
     <WafBlockDialog />
     <ToastHost />
   </div>
